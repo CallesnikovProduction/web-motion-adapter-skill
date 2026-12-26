@@ -1,0 +1,10 @@
+# Keep the public package limited to documentation and the installable skill.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/skills/
+!/skills/callesnikov-web-motion-adapter/
+!/skills/callesnikov-web-motion-adapter/SKILL.md
+!/skills/callesnikov-web-motion-adapter/references/
+!/skills/callesnikov-web-motion-adapter/references/sources.md
