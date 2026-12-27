@@ -1,4 +1,4 @@
-![web-motion-adapter-skill](.utils/wba-skill-banner.png)
+![web-motion-adapter-skill](assets/wba-skill-banner.png)
 # Web Motion Adapter
 
 An agent skill for adapting animated web components to Remotion or HyperFrames. It helps you find a visual technique, check its license and make the animation reproducible at any point on the timeline.
