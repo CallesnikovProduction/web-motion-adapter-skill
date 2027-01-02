@@ -19,6 +19,8 @@ Start with what the viewer should understand: *the same card got bigger*, or *a 
 
 **Ideas or implementation?** For options, give a short set of distinct treatments (for example, hold-and-cut versus an anchored reveal) and say what each communicates. No patch for an ideas request. For implementation, specify the trigger, endpoints, moving properties, easing, duration and hold. Match existing motion tokens; “premium” doesn't imply blur, bounce or overshoot.
 
-**Respect the medium.** In a live UI use real control state; target named properties rather than `transition: all`. Often opacity or transform suffices. Roughly 120–400 ms is a starting range for a small live interaction, not a deadline for reading a shot. With reduced motion, preserve the control's function, state and feedback; remove unnecessary travel.
+**Respect the medium.** In a live UI use real control state; target named properties rather than `transition: all`. Often opacity or transform suffices. Roughly 120–400 ms is a starting range for a small live interaction, not a deadline for reading a shot. Honor the host's reduced-motion setting (on the web, `prefers-reduced-motion: reduce`): remove unnecessary travel, not the control's function or feedback.
+
+For an explicitly animated GitHub profile SVG, work within the embedding host's supported SVG features, without JavaScript or a live UI runtime. Keep the artwork readable if animation is disabled; do not animate a requested still.
 
 In video, choose a fixed motion variant, not the preview machine's preference. Use the [native clock](../SKILL.md#rebuild-the-clock): e.g. keep the trigger shut until 1.0 s; from 1.0 to 1.2 s reveal the list; then hold open. At 1.1 s the input to easing is one half, whether approached from frame zero or from the end. Entering or leaving the sequence must not depend on firing a browser event. No extra dependency is needed for that reveal.
