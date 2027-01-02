@@ -13,6 +13,8 @@ Read the host project's instructions and check its engine version before adaptin
 2. Check the project's existing effects, public APIs and examples. Prefer configuring an existing effect. Look for a missing operation such as persistent point correspondence instead of another particle style.
 3. If needed, use the [source directory](references/sources.md#choose-by-creative-capability) to compare a few candidates. Prefer free, readable, dependency-light implementations. A screenshot, preview, prompt, search result or registry listing alone establishes neither provenance nor permission.
 
+For an open motion choice in a product shot, or an explicitly requested live UI concept, use the [UI motion picker](references/ui-motion-picker.md). For a requested interaction review or a shot with an unclear state change, use the [interaction review](references/interaction-review.md). Ideas and reviews need no video engine or implementation. A fixed reference needs no alternative effect; a static asset needs no choreography.
+
 ## Choose what to adapt
 
 Read the [capability index](references/sources.md#choose-by-creative-capability) by shot intent. Follow the selected source to its rights and acquisition record. Check the specific file and revision even if another item from that library was approved.
