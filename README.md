@@ -56,6 +56,8 @@ A good interaction already has a rhythm. A button yields under pressure. A card 
 4. **Compose.** Use the native tools of your chosen engine. Keep reusable motion separate from the story, artwork, and data of a particular shot.
 5. **Verify.** Compare the same moment after a cold start, a backward seek, and uninterrupted playback. Check that maps, charts, and fonts resolve locally. Leave visual approval and final rendering to the human.
 
+For a product shot, [pick motion for one change](skills/callesnikov-web-motion-adapter/references/ui-motion-picker.md) or [check whether the change reads](skills/callesnikov-web-motion-adapter/references/interaction-review.md).
+
 Read the [full skill](skills/callesnikov-web-motion-adapter/SKILL.md) for the adaptation workflow and verification checks.
 
 ---
